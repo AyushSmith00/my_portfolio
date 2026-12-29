@@ -1,6 +1,6 @@
 # Ayush — Developer Portfolio
 
-A personal developer portfolio showcasing my work, technical interests, and development experience.
+A personal developer portfolio showcasing my work and technical interests.
 
 ## Overview
 
